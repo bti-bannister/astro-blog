@@ -70,7 +70,7 @@ content:
       - name: layout
         type: string
         hidden: true
-        default: ../layouts/AboutLayout.astro
+        default: ../layouts/Main.astro
       - name: title
         label: Title
         type: string
