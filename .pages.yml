@@ -62,3 +62,21 @@ content:
         options:
           input: public/assets
           output: /assets
+  - name: main
+    label: Main page
+    type: file
+    path: src/pages/main.md
+    fields:
+      - name: layout
+        type: string
+        hidden: true
+        default: ../layouts/AboutLayout.astro
+      - name: title
+        label: Title
+        type: string
+      - name: body
+        label: Body
+        type: rich-text
+        options:
+          input: public/assets
+          output: /assets
